@@ -1,0 +1,8 @@
+{"changes": [
+  {"version": 5, "date": "2026-11-25", "items": [
+    "vowel is an effect in the unit's own list: hold shift, press T3 and pick it. It makes a sound say a, e, i, o or u.",
+    "Blue sets the vowel, ochre shifts the formants, grey adds motion, orange mixes dry to wet. Shift + blue is RES, shift + orange is LEVEL.",
+    "Press T3 to see a drawn page: a head in profile and a vowel chart. T3 again switches vowel off or on.",
+    "MOTION to the left follows how loud you play; to the right it sweeps in time with the tempo."
+  ]}
+]}

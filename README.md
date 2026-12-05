@@ -36,6 +36,8 @@ Played over MIDI by a script and recorded from the unit's own USB audio; only th
 
 The full guide is [docs/vowel.md](docs/vowel.md).
 
+[manual.md](manual.md) has the steps card by card; the install page shows it beside the pack.
+
 ## Status
 
 Tried on a unit on 2026-11-25: OS 1.7.3, open-field 0.19 (base 37); it also starts on open-field 0.21 (base 39). The tests were run by remote control over USB: keys and knobs sent as MIDI, the unit's log, its USB audio, and a webcam on the screen.
@@ -79,6 +81,10 @@ It needs open-field 0.12 or later (base 30 or later) and no other pack. There is
 | `source/vowel-face.svg.make` | The picture of the page, in the form the unit makes it from at the start |
 | `source/vowel_card.s`, `source/vowel_pictures.s` | Made from `recipe.json` by open-field's `tools/pack_build.py`: the pack's card and its list of pictures |
 | `docs/vowel.md` | The full guide |
+| [`manual.md`](manual.md) | The how-to-use manual, card by card, which the install page shows beside the pack |
+| `changes.json` | The notes of the published version, which the install page shows |
+| `picture.png` | The tile picture the install page shows for the pack |
+| `pictures/` | The pictures the manual uses |
 | `media/` | Two photos of the unit's screen and the four recordings |
 | `LICENSE` | MIT |
 
