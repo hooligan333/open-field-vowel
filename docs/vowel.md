@@ -2,7 +2,7 @@
 
 vowel is a formant filter for the OP-1 Field: it makes any sound say a, e, i, o, u. It is an [open-field](https://github.com/LaP0573/open-field) pack and an effect of the unit's own kind, in the unit's lists of effects.
 
-This guide is for `vowel.pack` version 6 (32,349 bytes, SHA-256 `a2fa32622d610db1cc40fbf6f49017cf135e88081c972ef370218c9e69ae8765`). It needs OS 1.7.3 with open-field 0.12 or later (base 30 or later). On a wagon, its page and the wagon's own RES and LEVEL need open-field 0.27 or later (base 45). It changes no place of the firmware, names no address of it and needs no other pack.
+This guide is for `vowel.pack` version 6 (32,349 bytes, SHA-256 `f11a7c944798c49f0d8a912ad2579362a34450d27dc7d19d9f12c678d1bc0668`). It needs OS 1.7.3 with open-field 0.12 or later (base 30 or later). On a wagon, its page and the wagon's own RES and LEVEL need open-field 0.27 or later (base 45). It changes no place of the firmware, names no address of it and needs no other pack.
 
 ![vowel's page with VOWEL at a](../media/vowel-a.jpg)
 

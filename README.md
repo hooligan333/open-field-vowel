@@ -74,7 +74,7 @@ It needs open-field 0.12 or later (base 30 or later) and no other pack. On a wag
 
 | File | What |
 | --- | --- |
-| `vowel.pack` | The pack, version 6: 32,349 bytes, SHA-256 `a2fa32622d610db1cc40fbf6f49017cf135e88081c972ef370218c9e69ae8765` |
+| `vowel.pack` | The pack, version 6: 32,349 bytes, SHA-256 `f11a7c944798c49f0d8a912ad2579362a34450d27dc7d19d9f12c678d1bc0668` |
 | `source/recipe.json` | Its name, version and sources, and the effect's four values |
 | `source/vowel.cpp` | The pack: the effect's block function, RES and LEVEL on shift, the page |
 | `source/vowel_core.h` | The sound: the formant table and the filters, in whole-number arithmetic |
